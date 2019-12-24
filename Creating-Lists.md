@@ -1,0 +1,1 @@
+New lists can be created. A file name and at least one bug number is needed to create a new list. Multiple bugs can be added by separating the bug numbers with a comma. The UI is then refreshed with the new list.

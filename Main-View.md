@@ -1,4 +1,3 @@
-### Main View
 Bugzilla Live uses a config file or comma separated numbers to retrieve bugs. The list of bugs specified in the config file is shown in the table, and is colour co-ordinated to the status of the bug, for example, ‘Critical’ bugs are red.
 
 Bugzilla Live refreshes itself every 30 seconds. If an bug has been changed since the last refresh, the table is updated to reflect the changes as well.
